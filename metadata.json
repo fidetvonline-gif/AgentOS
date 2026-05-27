@@ -1,0 +1,7 @@
+{
+  "name": "AgentOS",
+  "description": "An AI-powered product planning engine that transforms raw startup ideas into professional software documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
